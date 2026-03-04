@@ -1,0 +1,6 @@
+/* StoryTree Styles, Ver.0.1.9 */
+/* Build Date: 2025-01-24T20:25:19.582Z */
+
+.story-dialogue{background:rgba(43, 42, 43, 0.95);border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.3);display:grid;gap:10px;grid-template-areas:"avatar name" "avatar content" "choices choices";grid-template-columns:80px 1fr;margin:20px auto;max-width:600px;padding:15px;position:relative}.story-dialogue .avatar{background-color:#e0e0e0;background-position:50%;background-size:cover;border-radius:4px;grid-area:avatar;height:60px;width:60px}.story-dialogue .name{color:#fff;font-size:1.1em;font-weight:700;grid-area:name;padding:5px 0}.story-dialogue .content{color:#e0e0e0;grid-area:content;line-height:1.5;margin-bottom:15px}.story-dialogue .choices{border-top:1px solid #444;display:flex;flex-direction:column;gap:8px;grid-area:choices;padding-top:10px}.story-dialogue .choices a{background:#444;border-radius:4px;color:#fff;padding:8px 15px;text-decoration:none;transition:background .2s}.story-dialogue .choices a:hover{background:#666;cursor:pointer}
+
+/* End StoryTree Styles */

@@ -1,0 +1,71 @@
+:: StoryTitle
+FROM
+
+
+:: StoryData
+{
+  "ifid": "D2C1A6C6-6797-40AC-808B-159429B819AF",
+  "format": "SugarCube",
+  "format-version": "2.37.3",
+  "start": "序章",
+  "tag-colors": {
+    "nobr": "yellow"
+  },
+  "zoom": 0.6
+}
+:: StoryDisplayTitle {"position":"325,550","size":"100,100"}
+
+轮回之中的
+不屈之花
+<hr style="border: none; border-top: 1px solid white; margin: 1px;">
+
+:: StoryCaption {"position":"325,550","size":"100,100"}
+[一些图片]
+姓名:$username
+探窟等级:$di
+年龄:$old
+性别:$gender
+速度:$speed
+力量:$power
+灵感:$linggan
+直觉:$zhijue
+
+
+b:<<do tag "b" >> $b<</do>>
+你向奈落之地靠近了 $a 步.
+
+
+[我会向你献予百年香]
+
+:: StoryMenu   {"position":"325,550","size":"100,100"}
+<<link b>>
+<<set $b += 1>>
+<<redo "b">>
+<</link>>
+
+<<link "背包">>
+<</link>>
+
+<<link "遗物图鉴">>
+  <<if tags().includes("yiwu")>>
+    <!-- 当前在遗物栏 -->
+    <<goto $lastVisited>>
+<<else>>
+   <!-- 不在遗物栏 -->
+  <<set $lastVisited = passage()>>
+    <<goto "遗物栏">>
+<</if>>
+<</link>>
+
+:: PassageHeader   {"position":"325,550","size":"100,100"}
+<p class="topp">阿比斯年历1433年 4月中。
+[深界一层 阿比斯入口]</p>
+:: StoryInit {"position":"325,550","size":"100,100"}
+<<set $a = 0>> 
+<<set $b = 0>> 
+<<set $username = " ">> 
+<<set $old = 0>> 
+<<set $gender = "">> 
+<<set $speed = 0,$power = 0,$linggan = 0,$zhijue = 0>> 
+<<set $di = 0>> 
+<<set $lastVisited = "">>

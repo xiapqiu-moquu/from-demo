@@ -1,0 +1,63 @@
+:: 第二章1
+<<set $a = 2>>
+$a
+天 雾蒙蒙的，
+阿比斯的上空还是一片黑沉的云层。
+因阿比斯而聚集的驻扎所之中，向往深渊的年轻探窟家们约定结伴偷偷前往阿比斯更深处........小小的人类规矩可阻止不了你们。冒险精神？好奇心？不，你们更愿将其称为.....命运，阿比斯正与命运连结，宛如母亲的脐带般缠绕着你们，这是你们所注定的命运，命运将会使其本就属于阿比斯的灵魂回归奈落......
+（现在你们的任务是避开其他管理员和探窟家成功逃向深渊第二层。）
+
+[[继续|第二章2]]
+
+:: 第二章2 [nobr]
+因为今天的计划，你一早就收拾好了要带走的行李，约定在5点守卫换班之时偷偷走向二层。你缓缓地推开了房门，向驻扎所大门前进着。<br>
+
+<<set $b = 1>>
+
+<<set $successRate to Math.trunc(($b / 10) * 100)>>
+<div id="check-area">
+<<if $a <= 0>>
+    抱歉,在天亮之前你已经失去了太多次机会.....目前你只能等待你的队友拯救你了....(请在此存档用队员营救打卡找官号恢复行动)<br>
+    [[恢复行动|第二章2恢复行动]]<br>
+    <<else>>
+    <br>
+    <<link "进行检定">>
+      /* 立即生成检定结果，但先不显示 */
+      <<set _roll to random(1,100)>>
+
+      <<replace "#check-area">>
+        <span id="box-wrapper"><div class="result-box is-rolling"></div></span>
+        <span id="message-wrapper"></span>
+      <</replace>>
+      <<timed 1.2s>>
+        <<replace "#box-wrapper">>
+          <div class="result-box"><<print _roll>></div>
+        <</replace>>
+
+        /* 在旁边的占位符中显示最终的成功/失败信息 */
+        <<if _roll <= $successRate>>
+          <<replace "#message-wrapper">>
+            <div class="result-message">
+              <span class="success">检定成功！</span> (你的骰值为 <<print _roll>>，要求 ≤ <<print $successRate>>)
+              <br>
+               [[重新开始|第二章2]]
+            </div>
+          <</replace>>
+        <<else>>
+          <br>  
+          <<replace "#message-wrapper">>
+            <div class="result-message">
+              <span class="failure">检定失败！</span> (你的骰值为 <<print _roll>>，要求 ≤ <<print $successRate>>)<br>
+            <<set $a = $a - 1>>
+            你还有$a次机会.<br>
+              [[重新开始|第二章2]]<br>
+            </div>
+            
+          <</replace>>
+        <</if>>
+      <</timed>>
+    <</link>>
+<</if>>
+    </div>
+
+
+

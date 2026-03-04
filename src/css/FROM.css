@@ -1,0 +1,71 @@
+.red{
+  color:red;
+}
+
+.ft15{
+	font-size: 15px;
+	font-weight: bold;
+}
+
+.topp{
+	font-size: 11px;
+	font-style: italic; 
+	color: #666666; 
+}
+
+
+
+
+body{
+  
+  color: #2f2e30;
+  background-color: #e2e2e1;
+}
+body[data-tags~="iii"] {
+    background-color: #403f40;
+    color: #ececec;
+a {
+	color: #ff2e2e;  /* 改成你想要的橙色 */
+}}
+
+
+#ui-bar {  
+ /*侧边栏主体*/
+	background-color: #333232;  /*背景颜色*/
+	border-right: 1px solid #e5e8e8;  /*侧边栏右边框大小和颜色*/
+	height: 100%;   /*侧边栏高度占视口的比例*/
+  color: #f5f4f4;
+}
+
+a {color: #a13dc9;  }
+a:hover {color: #311838;  }
+
+#ui-dialog {color: #ffffff;}
+#ui-dialog-titlebar{color: #ff3e4b;}
+
+.photo {
+    width: 500px;
+    border: 1px solid rgb(238, 238, 238); /* 加个边框 */
+}
+.touxiang {
+    width: 160px;
+    border: 1px solid rgb(238, 238, 238); /* 加个边框 */
+}
+
+#menu ul {   
+        /*menu里所有无序列表*/
+	margin: 1em 0 0;  /*顶部外边距1底部和左右外边距为0*/
+	padding: 0;  /*内边距设置为 0*/
+	list-style: none;  /*移除无序列表默认符号 */
+	border: 1px solid #d2cfcf;  /*边框*/
+}
+
+#story-title {  /*游戏标题*/
+	margin: 0;
+	font-size: 150%;  /*字体大小*/
+}
+
+
+
+
+

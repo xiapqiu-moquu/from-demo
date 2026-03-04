@@ -1,0 +1,16 @@
+:: 第二章2恢复行动
+<<set _huifu = "">>
+输入名字：
+<<textbox "_huifu" "">>
+
+<span id="tiaozhuan"></span> <<button "确认">>
+    <<if _huifu == "yyy">>
+         <<replace "#tiaozhuan">> [[成功|第二章1]]<</replace>><br>
+    <<else>>
+        <<replace "#tiaozhuan">>输入错误？请重新输入。<</replace>>
+    <</if>>
+<</button>><br>
+
+
+
+
